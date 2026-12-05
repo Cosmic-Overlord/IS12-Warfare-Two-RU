@@ -89,6 +89,24 @@
 			if(warfare_faction == BLUE_TEAM)
 				for(var/area/A in GLOB.blue_captured_zones)
 					stat("Captured Trench:", A)
+			if(istype(lastarea, /area/warfare/battlefield/capture_point))
+				var/area/warfare/battlefield/capture_point/A = lastarea
+
+				var/allie_capture_progress
+				var/enemy_capture_progress
+				switch(warfare_faction)
+					if(BLUE_TEAM)
+						allie_capture_progress = A.blue_capture_progress
+						enemy_capture_progress = A.red_capture_progress
+					if(RED_TEAM)
+						allie_capture_progress = A.red_capture_progress
+						enemy_capture_progress = A.blue_capture_progress
+				var/stat_message
+				if(warfare_faction == A.captured)
+					stat_message = (1 - enemy_capture_progress/A.max_progress)*100
+				else
+					stat_message = (allie_capture_progress/A.max_progress)*100
+				stat("Trench capture progress:", "[stat_message]%")
 
 		if(crouching)
 			stat("Stance:", "Crouching")
