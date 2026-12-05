@@ -128,7 +128,7 @@
 
 /datum/job/soldier/blue_soldier/flame_trooper
 	title = "Blue Flame Trooper"
-	total_positions = 0
+	total_positions = 1
 	outfit_type = /decl/hierarchy/outfit/job/bluesoldier/flamer
 	auto_rifle_skill = 8
 	semi_rifle_skill = 8
@@ -153,7 +153,7 @@
 
 /datum/job/soldier/blue_soldier/sentry
 	title = "Blue Sentry"
-	total_positions = 0
+	total_positions = 1
 	outfit_type = /decl/hierarchy/outfit/job/bluesoldier/sentry
 	auto_rifle_skill = 5
 	semi_rifle_skill = 5

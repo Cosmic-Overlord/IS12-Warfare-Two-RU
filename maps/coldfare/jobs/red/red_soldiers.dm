@@ -130,7 +130,7 @@
 
 /datum/job/soldier/red_soldier/sentry
 	title = "Red Sentry"
-	total_positions = 0
+	total_positions = 1
 	outfit_type = /decl/hierarchy/outfit/job/redsoldier/sentry
 	auto_rifle_skill = 5
 	semi_rifle_skill = 5
@@ -157,7 +157,7 @@
 
 /datum/job/soldier/red_soldier/flame_trooper
 	title = "Red Flame Trooper"
-	total_positions = 0
+	total_positions = 1
 	outfit_type = /decl/hierarchy/outfit/job/redsoldier/flamer
 	auto_rifle_skill = 8
 	semi_rifle_skill = 8
